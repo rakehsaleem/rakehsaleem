@@ -10,7 +10,7 @@
 
 I am a **Data Scientist and ML/AI Engineer (Ph.D.)** with 5+ years of experience building and deploying production machine learning systems across **probabilistic time-series forecasting**, **multimodal computer vision**, and **agentic LLM workflows**. 
 
-- **Currently:** AI Engineer at **Kaba Construction**, architecting **MASON**—a two-stage multi-agent renovation platform in **LangGraph** that pairs multimodal LLM agents and Pydantic-validated structured outputs with deterministic Python pricing and **Google OR-Tools (CP-SAT)** crew scheduling.
+- **Currently:** AI Engineer, architecting **MASON**—a two-stage multi-agent renovation platform in **LangGraph** that pairs multimodal LLM agents and Pydantic-validated structured outputs with deterministic Python pricing and **Google OR-Tools (CP-SAT)** crew scheduling.
 - **Previously:** Data Scientist at **GA Telesis**, where I shipped a production intermittent-demand forecasting system for aviation spare parts on **AWS SageMaker** in 3.5 months and led an on-premise **Document AI** proof of concept (**LayoutLMv3, Qwen-VL, Florence-2**) for PII redaction across 50,000+ documents.
 - **Research Foundation:** Completed my Ph.D. at **Penn State**, developing gaze-supervised computer vision and **Vision Transformer (ViT)** distillation pipelines for automated structural and UAV inspection (**11 peer-reviewed publications, 340+ citations**; invited talks at **ETH Zurich** and **Thornton Tomasetti**).
 
